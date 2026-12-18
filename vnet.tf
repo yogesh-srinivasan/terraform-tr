@@ -7,6 +7,7 @@ resource "azurerm_virtual_network" "vnet" {
   tags = {
     name = "Yogesh"
     purpose = "demo"
+    git = "true"
   }
 }
 
