@@ -1,3 +1,8 @@
+provider "azurerm" {    
+  features {}
+	
+}
+
 resource "azurerm_virtual_network" "vnet" {
   name                = "vnet20"
   location            = "centralindia"
@@ -8,6 +13,7 @@ resource "azurerm_virtual_network" "vnet" {
     name = "Yogesh"
     purpose = "demo"
     git = "true"
+    env = "dev"
   }
 }
 
